@@ -1,0 +1,127 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "PHP Book",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Backend",
+        "Programming"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "React",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Frontend",
+        "Javascript",
+        "Programming"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Javascript Book",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Frontend",
+        "Javascript",
+        "Programming"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "NodeJs Book",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Backend",
+        "Javascript",
+        "Programming"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "VueJs Book",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Frontend",
+        "Javascript",
+        "Programming"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "TypeScript Book",
+      "description": "This is a good book for beginner",
+      "categories": [
+        "Javascript",
+        "Programming"
+      ]
+    },
+    {
+      "id": 0.7965387544996674,
+      "title": "Eum in eiusmod in au",
+      "description": "Debitis aperiam faci",
+      "categories": [
+        "Accusamus est offici"
+      ]
+    },
+    {
+      "id": 0.519357807273721,
+      "title": "Aliqua Nemo volupta",
+      "description": "Nam dolor amet cons",
+      "categories": [
+        "Enim non aliquid con"
+      ]
+    },
+    {
+      "id": "b53b",
+      "title": "Dolores dolor volupt",
+      "description": "Soluta illo magna mo",
+      "categories": [
+        "Lorem adipisicing do"
+      ]
+    },
+    {
+      "id": "edc7",
+      "title": "Repudiandae nobis es",
+      "description": "Accusantium do sint ",
+      "categories": [
+        "Aspernatur voluptate"
+      ]
+    },
+    {
+      "id": "611d",
+      "title": "Est sunt saepe odio",
+      "description": "Et fuga Autem sunt ",
+      "categories": [
+        "Consequatur labore "
+      ]
+    },
+    {
+      "id": "0c54",
+      "title": "Est sunt saepe odio",
+      "description": "Et fuga Autem sunt ",
+      "categories": [
+        "Consequatur labore "
+      ]
+    },
+    {
+      "id": "8dc4",
+      "title": "Est sunt saepe odio",
+      "description": "Et fuga Autem sunt ",
+      "categories": [
+        "Consequatur labore "
+      ]
+    },
+    {
+      "id": "34f9",
+      "title": "Reading English",
+      "description": "For Intermediate Level",
+      "categories": [
+        "B2",
+        "B1"
+      ]
+    }
+  ]
+}
